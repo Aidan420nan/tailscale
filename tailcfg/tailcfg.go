@@ -149,10 +149,11 @@ type CapabilityVersion int
 //   - 104: 2024-08-03: SelfNodeV6MasqAddrForThisPeer now works
 //   - 105: 2024-08-05: Fixed SSH behavior on systems that use busybox (issue #12849)
 //   - 106: 2024-09-03: fix panic regression from cryptokey routing change (65fe0ba7b5)
-//   - 107: 2024-10-30: add App Connector to conffile (PR #13942)
+//   - 107: 2024-10-30: add AppConnector to conffile (PR #13942)
 //   - 108: 2024-11-08: Client sends ServicesHash in Hostinfo, understands c2n GET /vip-services.
 //   - 109: 2024-11-18: Client supports filtertype.Match.SrcCaps (issue #12542)
-const CurrentCapabilityVersion CapabilityVersion = 109
+//   - 110: 2024-11-20: Kubernetes Ingress proxies now only advertise an HTTPS endpoint when/if it's ready to receive traffic from tailnet (pr #14165).
+const CurrentCapabilityVersion CapabilityVersion = 111
 
 type StableID string
 
