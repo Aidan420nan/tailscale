@@ -153,7 +153,7 @@ type CapabilityVersion int
 //   - 108: 2024-11-08: Client sends ServicesHash in Hostinfo, understands c2n GET /vip-services.
 //   - 109: 2024-11-18: Client supports filtertype.Match.SrcCaps (issue #12542)
 //   - 110: 2024-11-20: Kubernetes Ingress proxies now only advertise an HTTPS endpoint when/if it's ready to receive traffic from tailnet (pr #14165).
-const CurrentCapabilityVersion CapabilityVersion = 111
+const CurrentCapabilityVersion CapabilityVersion = 110
 
 type StableID string
 
